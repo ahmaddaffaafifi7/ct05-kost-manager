@@ -19,4 +19,15 @@ This file shows who added and is responsible for each part of Kost Manager. It f
 | models.py | KostSystem with add_room(), check_in() and check_out() | Adding rooms, check-in and check-out |
 | README.md | | Project description and the table of required elements |
 
-
+## Ahmad Daffa Afifi (2606897545)
+ 
+| File | Class or function | Feature |
+|---|---|---|
+| ⁠ models.py ⁠ | ⁠ pay_rent() ⁠, ⁠ get_arrears() ⁠ and ⁠ monthly_recap() ⁠ in ⁠ KostSystem ⁠ | Rent payment, arrears list and monthly recap |
+| ⁠ main.py ⁠ | ⁠ main() ⁠ and ⁠ print_menu() ⁠ | Menu with ⁠ match/case ⁠ |
+| ⁠ main.py ⁠ | ⁠ read_int() ⁠, ⁠ read_text() ⁠, ⁠ read_phone() ⁠, ⁠ read_date() ⁠ and ⁠ read_room_id() ⁠ | Input validation |
+| ⁠ main.py ⁠ | ⁠ format_rupiah() ⁠ and ⁠ format_month() ⁠ | Output formatting |
+| ⁠ main.py ⁠ | ⁠ show_rooms() ⁠, ⁠ show_arrears() ⁠ and ⁠ show_recap() ⁠ | Output tables and the recap |
+| ⁠ main.py ⁠ | ⁠ check_in_tenant() ⁠, ⁠ pay_rent() ⁠ and ⁠ check_out_tenant() ⁠ | Menu options that change the data |
+| ⁠ storage.py ⁠ | ⁠ create_default_system() ⁠, ⁠ save_data() ⁠ and ⁠ load_data() ⁠ | Saving and loading the JSON file |
+| | | GitHub repository setup |
