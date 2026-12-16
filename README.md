@@ -189,8 +189,3 @@ The program shows a message and asks again, or returns to the menu, instead of c
 - One building and one user at a time, with no login
 - A month must be paid in full, so instalments are not supported
 - The due date and fee percentages are set in the code and cannot be changed from the menu
- 
-## AI and tools used
- 
-- **Claude (Anthropic):** helped with the program design and wrote the first draft of this README.
-- `TODO`: add any other AI tool, tutorial or website used, and what it was used for.
