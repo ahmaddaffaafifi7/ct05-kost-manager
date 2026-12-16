@@ -122,13 +122,6 @@ ct05-kost-manager/
 | `Room` | `room_id`, `rent`, `tenant` | `is_vacant()`, `assign_tenant()`, `release_tenant()` |
 | `KostSystem` | `rooms`, `payments` | `add_room()`, `check_in()`, `pay_rent()`, `get_arrears()`, `monthly_recap()`, `check_out()` |
  
-```mermaid
-classDiagram
-    KostSystem "1" o-- "many" Room : manages
-    Room "1" o-- "0..1" Tenant : occupied by
-    KostSystem ..> Tenant : creates at check-in
-```
- 
 ## Where the required elements are
  
 | Element | Location | Purpose |
