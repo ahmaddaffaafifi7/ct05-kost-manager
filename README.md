@@ -19,7 +19,7 @@ All three of us write code. Who wrote which class, function and feature is in [C
 ## Links
  
 - Repository: https://github.com/ahmaddaffaafifi7/ct05-kost-manager
-- Demo video (max. 10 minutes): `TODO`
+- Demo video (max. 10 minutes): https://youtu.be/qAHo-bHbpmQ
  
 ## The problem
  
