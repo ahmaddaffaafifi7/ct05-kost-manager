@@ -107,7 +107,6 @@ ct05-kost-manager/
 ├── models.py          Tenant, Room and KostSystem classes
 ├── logic.py           Days late, late fee, payment status and unpaid months
 ├── storage.py         Load and save JSON data
-├── kost_data.json     Saved data, created by the program
 ├── tests/
 │   └── test_logic.py  Unit tests for logic.py
 ├── CONTRIBUTIONS.md
@@ -186,5 +185,4 @@ Wrong input doesn't crash the program. It shows a message, then either asks agai
 - The due date and the fee percentages are written in the code, so you can't change them from the menu
 
 ## AI and tools used
-
-We used Claude for the design and for the guide of main.py, models.py, logic.py and storage.py.
+We used Claude for the design, debugging and for the guide of main.py, models.py, logic.py and storage.py.
