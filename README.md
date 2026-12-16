@@ -184,3 +184,5 @@ Wrong input doesn't crash the program. It shows a message, then either asks agai
 - A month has to be paid in full, so paying in instalments doesn't work
 - The monthly recap goes by the month the rent is for, not the day it was paid
 - The due date and the fee percentages are written in the code, so you can't change them from the menu
+
+We used Claude for the design and for the guide of main.py, models.py, logic.py and storage.py.
