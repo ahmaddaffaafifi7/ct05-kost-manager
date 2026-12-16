@@ -1,3 +1,5 @@
+from logic import calculate_days_late, calculate_late_fee, list_unpaid_months
+
 class Tenant:
     """A person who rents a room."""
 
@@ -39,7 +41,8 @@ class Room:
         """Make the room empty again."""
         self.tenant = None
 
-        class KostSystem:
+
+class KostSystem:
     """Runs the whole kost. It holds all the rooms and the payment history."""
 
     def __init__(self):
@@ -143,4 +146,3 @@ class Room:
                 total_rent += rent
                 total_fee += late_fee
         return (count, total_rent, total_fee)
-    
