@@ -83,3 +83,64 @@ class Room:
 
         room.release_tenant()
         return True
+
+    def pay_rent(self, room_id, today):
+        """Pay the oldest unpaid month. Return the payment, or None."""
+        if room_id not in self.rooms:
+            return None
+        room = self.rooms[room_id]
+        if room.is_vacant():
+            return None
+
+        tenant = room.tenant
+        unpaid = list_unpaid_months(tenant.check_in, tenant.paid_months, today)
+        if not unpaid:
+            return None
+
+        month = unpaid[0]  # the list goes from oldest to newest
+        days_late = calculate_days_late(month, today)
+        late_fee = calculate_late_fee(days_late, room.rent)
+        tenant.mark_paid(month)
+        payment = (room_id, tenant.name, month, room.rent, late_fee)
+        self.payments.append(payment)
+        return payment
+
+    def get_arrears(self, today):
+        """Return a list of (room id, name, days late, rent owed, late fee)."""
+        arrears = []
+        for room in self.rooms.values():
+            if room.is_vacant():
+                continue
+
+            tenant = room.tenant
+            most_days = 0
+            rent_owed = 0
+            total_fee = 0
+            for month in list_unpaid_months(
+                tenant.check_in, tenant.paid_months, today
+            ):
+                days_late = calculate_days_late(month, today)
+                # this month can be unpaid but not late yet, so we skip it
+                if days_late > 0:
+                    most_days = max(most_days, days_late)
+                    rent_owed += room.rent
+                    total_fee += calculate_late_fee(days_late, room.rent)
+
+            if most_days > 0:
+                arrears.append(
+                    (room.room_id, tenant.name, most_days, rent_owed, total_fee)
+                )
+        return arrears
+
+    def monthly_recap(self, month):
+        """Return (number of payments, total rent, total fee) for one month."""
+        count = 0
+        total_rent = 0
+        total_fee = 0
+        for _, _, paid_month, rent, late_fee in self.payments:
+            if paid_month == month:
+                count += 1
+                total_rent += rent
+                total_fee += late_fee
+        return (count, total_rent, total_fee)
+    
