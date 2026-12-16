@@ -8,12 +8,12 @@ Case Study 2, Computational Thinking, Faculty of Engineering, Universitas Indone
  
 ## Team
  
-Group number: `TODO`
+Group number: 
  
 | Full name | Student ID (NPM) | Role |
 |---|---|---|
-| Adila Rafa Oktodio | 2606777830 | Interface & Integration Lead |
-| Ahmad Daffa Afifi | 2606897545 | Data & Classes Lead |
+| Adila Rafa Oktodio | 2606777830 | Data & Classes Lead |
+| Ahmad Daffa Afifi | 2606897545 | Interface & Integration Lead |
 | Razan Nazhif Izary | 2606730202 | Logic Lead |
  
 All three of us write code. Who wrote which class, function and feature is in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
@@ -41,7 +41,7 @@ We made it for an owner or caretaker who looks after one building.
  
 ## How to run
  
-- Python version we used: `TODO` <!-- run: python --version -->
+- Python version we used: Python 3.10
 - Oldest version that works: Python 3.10, because the menu uses `match/case`
  
 We only used the standard library so there is nothing else to install.
@@ -184,7 +184,3 @@ Wrong input doesn't crash the program. It shows a message, then either asks agai
 - A month has to be paid in full, so paying in instalments doesn't work
 - The monthly recap goes by the month the rent is for, not the day it was paid
 - The due date and the fee percentages are written in the code, so you can't change them from the menu
- 
-## AI and tools used
- 
-- We used Claude for the design and for the guide of main.py, models.py, logic.py and storage.py.
