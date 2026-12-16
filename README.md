@@ -14,7 +14,7 @@ Group number: `TODO`
 |---|---|---|
 | Adila Rafa Oktodio | 2606777830 | Data & Classes Lead |
 | Ahmad Daffa Afifi | `TODO` | Logic Lead |
-| Razan Nazhif Izary | `TODO` | Interface & Integration Lead |
+| Razan Nazhif Izary | 2606730202 | Interface & Integration Lead |
  
 All three of us write code. Who wrote which class, function and feature is in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
  
