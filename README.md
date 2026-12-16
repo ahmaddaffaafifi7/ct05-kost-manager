@@ -12,9 +12,9 @@ Group number: `TODO`
  
 | Full name | Student ID (NPM) | Role |
 |---|---|---|
-| Adila Rafa Oktodio | 2606777830 | Data & Classes Lead |
-| Ahmad Daffa Afifi | `TODO` | Logic Lead |
-| Razan Nazhif Izary | 2606730202 | Interface & Integration Lead |
+| Adila Rafa Oktodio | 2606777830 | Interface & Integration Lead |
+| Ahmad Daffa Afifi | 2606897545 | Data & Classes Lead|
+| Razan Nazhif Izary | 2606730202 | Logic Lead |
  
 All three of us write code. Who wrote which class, function and feature is in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
  
