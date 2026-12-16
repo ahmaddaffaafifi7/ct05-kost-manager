@@ -31,3 +31,13 @@ This file shows who added and is responsible for each part of Kost Manager. It f
 | ⁠ main.py ⁠ | ⁠ check_in_tenant() ⁠, ⁠ pay_rent() ⁠ and ⁠ check_out_tenant() ⁠ | Menu options that change the data |
 | ⁠ storage.py ⁠ | ⁠ create_default_system() ⁠, ⁠ save_data() ⁠ and ⁠ load_data() ⁠ | Saving and loading the JSON file |
 | | | GitHub repository setup |
+
+## Razan Nazhif Izary (2606730202)
+ 
+| File | Class or function | Feature |
+|---|---|---|
+| logic.py | calculate_days_late() | Days past the due date |
+| logic.py | calculate_late_fee() | Late fee tiers |
+| logic.py | get_payment_status() | PAID, DUE or LATE status |
+| logic.py | list_unpaid_months() | Finding the unpaid months |
+| tests/test_logic.py | TestDaysLate, TestLateFee, TestPaymentStatus and TestUnpaidMonths | 13 unit tests for logic.py |
