@@ -38,3 +38,48 @@ class Room:
     def release_tenant(self):
         """Make the room empty again."""
         self.tenant = None
+
+        class KostSystem:
+    """Runs the whole kost. It holds all the rooms and the payment history."""
+
+    def __init__(self):
+        """Start with no rooms and no payments."""
+        self.rooms = {}  # room id -> Room, so we can find a room by its id
+        self.payments = []  # tuples of (room id, name, month, rent, late fee)
+
+    def add_room(self, room_id, rent):
+        """Add a new room. Return False if the id is already used."""
+        # without this check the old room and its tenant would get replaced
+        if room_id in self.rooms:
+            return False
+        self.rooms[room_id] = Room(room_id, rent)
+        return True
+
+    def check_in(self, room_id, name, phone, date_in):
+        """Move a new tenant in. Return False if the room can't be used."""
+        if room_id not in self.rooms:
+            return False
+        room = self.rooms[room_id]
+        if not room.is_vacant():
+            return False
+
+        room.assign_tenant(Tenant(name, phone, date_in))
+        month = (date_in.year, date_in.month)
+        self.payments.append((room_id, name, month, room.rent, 0))
+        return True
+
+    def check_out(self, room_id, today):
+        """Move a tenant out. Return False if empty or rent is still unpaid."""
+        if room_id not in self.rooms:
+            return False
+        room = self.rooms[room_id]
+        if room.is_vacant():
+            return False
+
+        tenant = room.tenant
+        # we check this first because the paid months are gone after they leave
+        if list_unpaid_months(tenant.check_in, tenant.paid_months, today):
+            return False
+
+        room.release_tenant()
+        return True
