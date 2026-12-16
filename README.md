@@ -4,11 +4,9 @@ Kost Manager is a Python program for the owner of a small boarding house (kost).
  
 Case Study 2, Computational Thinking, Faculty of Engineering, Universitas Indonesia, 2026.
  
-> We are still building this, so some parts of this README describe the plan and not finished code. <!-- TODO: delete this line when the code is finished -->
- 
 ## Team
- 
-Group number: 
+
+Group : 10
  
 | Full name | Student ID (NPM) | Role |
 |---|---|---|
@@ -53,12 +51,15 @@ python main.py
 ```
  
 To run the unit tests, stay in the same folder and use:
- 
-<!-- TODO: remove this part if tests/test_logic.py is never written -->
+
 ```bash
-python -m unittest tests.test_logic
+git pull
+mkdir -p tests
+git mv test_logic.py tests/
+git commit -m "Move tests into tests folder"
+git push
 ```
- 
+
 ## Menu
  
 ```text
