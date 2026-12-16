@@ -53,11 +53,7 @@ python main.py
 To run the unit tests, stay in the same folder and use:
 
 ```bash
-git pull
-mkdir -p tests
-git mv test_logic.py tests/
-git commit -m "Move tests into tests folder"
-git push
+python -m unittest tests.test_logic
 ```
 
 ## Menu
